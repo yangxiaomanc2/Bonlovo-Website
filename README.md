@@ -6,6 +6,8 @@ Bonlovo（伴珞）是一个围绕情侣智能手环与双人陪伴体验建立�
 
 ## Website
 
+**Live website:** https://yangxiaomanc2.github.io/Bonlovo-Website/
+
 - Single-page responsive brand website.
 - Built with semantic HTML, CSS and vanilla JavaScript.
 - No build step or third-party JavaScript dependencies.
